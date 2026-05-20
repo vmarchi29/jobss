@@ -1,0 +1,132 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: white;
+}
+
+.top-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-left img {
+    width: 50px;
+}
+
+.top-left ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.top-left ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.cat-select {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    background: white;
+    color: black;
+}
+
+.cat-select:hover {
+    border-color: #999;
+}
+
+.top-right input {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+.top-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.top-right img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.top-right button{
+    border-radius: 50%;
+}
+.banner{
+    position: relative;
+    width: 80%;
+    border-radius: 20px;
+    margin-left: 10%;
+    margin-top: 10px;
+}
+.findbanner {
+    position: relative;
+    background: linear-gradient(red, green);
+    border-radius: 20px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.fydj {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    animation: moves 10s infinite linear;
+}
+
+.findjob{
+    height: 200px;
+    width: 40%;
+    font-size: 50px;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+}
+.postjob{
+    height: 200px;
+    width: 40%;
+    font-size: 50px;
+    border-radius: 20px;
+    background-color: green;
+    color: white;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes moves {
+    0%{
+        transform: translateX(60%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+.drk {
+    background-color: #111;
+    color: #ffffff;
+}
+.drk .navbar{
+    background-color: black;
+    color: white;
+}
+.drk ul li a{
+    color: white;
+}

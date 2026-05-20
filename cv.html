@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./cv.css">
+</head>
+<body>
+    <div class="form-container">
+    <h2>განაცხადის შევსება</h2>
+    <div class="form-group">
+        <input type="text" placeholder="სახელი და გვარი" required>
+    </div>
+    <div class="form-group">
+        <input type="email" placeholder="Email" required>
+    </div>
+    <div class="form-group">
+        <select>
+            <option value="">გამოცდილება</option>
+            <option>გამოცდილება არ მაქვს</option>
+            <option>1-2 წელი</option>
+            <option>2-4 წელი</option>
+            <option>4+ წელი</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label>CV ატვირთვა</label>
+        <input type="file" required>
+    </div>
+    <div class="form-group">
+        <textarea placeholder="შეტყობინება"></textarea>
+    </div>
+    <button class="submit-btn" onclick="window.location.href='index.html'">გაგზავნა</button>
+</div>
+
+
+
+
+    <script src="./cv.js"></script>
+</body>
+</html>

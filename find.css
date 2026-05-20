@@ -1,0 +1,63 @@
+.cards{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+}
+.card{
+    border: 5px solid black;
+    height: auto;
+    width: 200px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 10px;
+}
+.save{
+    background-color: yellow;
+    border-radius: 10px;
+    padding: 3px;
+}
+.apply{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    padding: 3px;
+}
+.title{
+    background: linear-gradient(to right,red,blue);
+    border-radius: 10px;
+    height: 20px;
+    color: white;
+}
+a{
+    font-size: 50px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+#lowtohigh {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background: linear-gradient(to bottom,orange,pink);
+    color: black;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#hightolow {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background: linear-gradient(to bottom,orange,pink);
+    color: black;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
